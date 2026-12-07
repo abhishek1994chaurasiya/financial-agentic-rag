@@ -1,0 +1,8 @@
+chromadb
+duckdb
+sentence-transformers
+ollama
+pandas
+pydantic
+tqdm
+langgraph
